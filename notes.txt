@@ -1,0 +1,43 @@
+CSS units?
+
+simple selector-based on name id,class
+combinator selector-select elements based on a specific relationship between them
+1.Descendant combinator(space)-matches all elenents they are descendant of a specified elements.
+2.Child combinator(>)-select all elements that are direct children of a specified elements.
+3.Next Sibling combinator(+)-is used to select an element that is directly after a specified element.
+4.Subsequent sibling combinator(~)-selects all elements that are next sibling of a specified elements.\
+
+
+pseudo-class -select elements based on a certain state[denoted by:]
+pseudo-element selector-select and style a part of an element[denoted by::]
+attribute selector-select elements based on attribute or attribute value
+
+CSS specificity-is an algorithm that determines which style declaration is ultimately applied to an elements
+. elements and pseudo elements
+. classes,attribute selectorand pseudo classes
+ . id selector
+. inline style                   
+
+
+Box Model-is used when taking about web design and layout
+.every box consists four parts:content,padding,borders,margins
+
+
+
+col-12 = 100%;
+
+col-6 = 50%;
+
+col-4 = 33.33%
+
+col-3 = 25%;
+
+col-1 = 8.33%;
+
+html form:-form tags acts as a container for different type of input elements
+    form- action aur method (get,post)
+  
+  label - defines a label for many form elements
+        lable- for
+
+ASCII--American standard code for information interchange
